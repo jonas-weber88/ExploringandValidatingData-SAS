@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_where_filtering",
+  "source_file": "L3-filtering2.sas",
+  "source_blob_sha": "de9c557e9858f92716efc578d74b9ff4ab77b3ee",
+  "source_commit": "937443652024c0e10171b7a860e3120170b97254",
+  "notes": "script.sas is a byte-identical copy; autoexec.sas supplies a small sample of the course table(s) under libname pg1"
+}

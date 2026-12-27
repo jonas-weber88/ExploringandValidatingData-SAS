@@ -1,0 +1,39 @@
+                                                   The Jenner System               06:02 Sunday, December 27, 2026     1
+
+                                   Obs    Type     ParkName
+
+                                    2     NPRES    Big Cypress National Preserve
+                                    3     NPRES    Denali National Park and Preserve
+
+                                                   The Jenner System               06:02 Sunday, December 27, 2026     2
+
+                                                             Short
+                                             Obs    Hotel     Stay    Camp
+
+                                              1       .        .        .
+                                              4       .        .        .
+
+                                                   The Jenner System               06:02 Sunday, December 27, 2026     3
+
+                                                               Short
+                                            Obs      Hotel      Stay    Camp
+
+                                             2     50000000     2000    3000
+                                             5     45000000      500       .
+
+                                                   The Jenner System               06:02 Sunday, December 27, 2026     4
+
+                             Obs           ParkName           Location               Count
+
+                              1     Acadia National Park      MAIN ENTRANCE           120
+                              6     Yosemite National Park    MAIN ENTRANCE NORTH     210
+
+                                                   The Jenner System               06:02 Sunday, December 27, 2026     5
+
+                             Obs           ParkName           Location               Count
+
+                              1     Acadia National Park      MAIN ENTRANCE           120
+                              2     Acadia National Park      Main Entrance            80
+                              5     Yosemite National Park    Main Entrance           300
+                              6     Yosemite National Park    MAIN ENTRANCE NORTH     210
+

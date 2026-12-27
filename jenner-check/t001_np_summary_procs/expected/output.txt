@@ -1,0 +1,262 @@
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     1
+
+                                                                              Day        Tent
+             Obs    Reg    Type     ParkName                                 Visits    Campers    RVCampers
+
+               1    PW     NP       Yosemite National Park                  4000000     120000       60000
+               2    PW     NP       Zion National Park                      3500000      90000       70000
+               3    IM     NP       Yellowstone National Park               4200000     150000      110000
+               4    IM     NP       Grand Teton National Park               3000000      70000       50000
+               5    SE     NP       Great Smoky Mountains National Park    12000000      80000       40000
+               6    SE     NPRES    Big Cypress National Preserve            900000       5000           .
+               7    AK     NPRES    Denali National Preserve                 500000       3000        2000
+               8    PW     NM       Muir Woods National Monument            1000000          0           0
+               9    IM     NM       Devils Tower National Monument           400000      20000       10000
+              10    NE     NP       Acadia National Park                    3300000      30000       25000
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     2
+
+                                                                              Day        Tent
+             Obs    Reg    Type     ParkName                                 Visits    Campers    RVCampers
+
+               1    PW     NP       Yosemite National Park                  4000000     120000       60000
+               2    PW     NP       Zion National Park                      3500000      90000       70000
+               3    IM     NP       Yellowstone National Park               4200000     150000      110000
+               4    IM     NP       Grand Teton National Park               3000000      70000       50000
+               5    SE     NP       Great Smoky Mountains National Park    12000000      80000       40000
+               6    SE     NPRES    Big Cypress National Preserve            900000       5000           .
+               7    AK     NPRES    Denali National Preserve                 500000       3000        2000
+               8    PW     NM       Muir Woods National Monument            1000000          0           0
+               9    IM     NM       Devils Tower National Monument           400000      20000       10000
+              10    NE     NP       Acadia National Park                    3300000      30000       25000
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     3
+
+                                                  The MEANS Procedure
+
+             Variable        N               Mean            Std Dev           Minimum             Maximum
+             ---------------------------------------------------------------------------------------------
+             DayVisits      10    3280000.0000000    3406138.2499508    400000.0000000    12000000.0000000
+             TentCampers    10      56800.0000000      53094.8836204         0.0000000      150000.0000000
+             RVCampers       9      40777.7777778      36165.5145746         0.0000000      110000.0000000
+             ---------------------------------------------------------------------------------------------
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  DayVisits
+
+                                                        Moments
+
+                            N                          10    Sum Weights                 10
+                            Mean                  3280000    Sum Observations      32800000
+                            Std Deviation      3406138.25    Variance            1.16018E13
+                            Skewness           2.08589956    Kurtosis            5.34173807
+                            Uncorrected SS     2.12000E14    Corrected SS        1.04416E14
+                            Coeff Variation    103.845678    Std Error Mean      1077115.49
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      3280000     Std Deviation            3406138
+                                 Median    3150000     Variance               1.1602E13
+                                 Mode            .     Range                   11600000
+                                                       Interquartile Range      3100000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   3.04517    Pr > |t|    0.0139
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       12000000
+                                                99%            12000000
+                                                95%            12000000
+                                                90%             8100000
+                                                75% Q3          4000000
+                                                50% Median      3150000
+                                                25% Q1           900000
+                                                10%              450000
+                                                5%               400000
+                                                1%               400000
+                                                0% Min           400000
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest-----        ------Highest-----
+ 
+                                         Value      Obs            Value      Obs
+
+                                        400000        9          3300000       10
+                                        500000        7          3500000        2
+                                        900000        6          4000000        1
+                                       1000000        8          4200000        3
+                                       3000000        4         12000000        5
+
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  TentCampers
+
+                                                        Moments
+
+                            N                          10    Sum Weights                 10
+                            Mean                    56800    Sum Observations        568000
+                            Std Deviation      53094.8836    Variance            2819066667
+                            Skewness           0.52550491    Kurtosis            -1.0086636
+                            Uncorrected SS     5.76340E10    Corrected SS        2.53716E10
+                            Coeff Variation    93.4769078    Std Error Mean      16790.0764
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     56800.00     Std Deviation              53095
+                                 Median   50000.00     Variance                2.8191E9
+                                 Mode          .       Range                     150000
+                                                       Interquartile Range        85000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.382951    Pr > |t|    0.0081
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        150000
+                                                 99%             150000
+                                                 95%             150000
+                                                 90%             135000
+                                                 75% Q3           90000
+                                                 50% Median       50000
+                                                 25% Q1            5000
+                                                 10%               1500
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                        -----Lowest----        -----Highest----
+ 
+                                         Value      Obs          Value      Obs
+
+                                             0        8          70000        4
+                                          3000        7          80000        5
+                                          5000        6          90000        2
+                                         20000        9         120000        1
+                                         30000       10         150000        3
+
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  RVCampers
+
+                                                        Moments
+
+                            N                           9    Sum Weights                  9
+                            Mean               40777.7778    Sum Observations        367000
+                            Std Deviation      36165.5146    Variance            1307944444
+                            Skewness           0.69763938    Kurtosis            0.09749933
+                            Uncorrected SS     2.54290E10    Corrected SS        1.04636E10
+                            Coeff Variation    88.6892728    Std Error Mean      12055.1715
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     40777.78     Std Deviation              36166
+                                 Median   40000.00     Variance                1.3079E9
+                                 Mode          .       Range                     110000
+                                                       Interquartile Range        50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.382596    Pr > |t|    0.0096
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        110000
+                                                 99%             110000
+                                                 95%             110000
+                                                 90%             110000
+                                                 75% Q3           60000
+                                                 50% Median       40000
+                                                 25% Q1           10000
+                                                 10%                  0
+                                                 5%                   0
+                                                 1%                   0
+                                                 0% Min               0
+
+
+                                                  Extreme Observations
+ 
+                                        -----Lowest----        -----Highest----
+ 
+                                         Value      Obs          Value      Obs
+
+                                             0        8          40000        5
+                                          2000        7          50000        4
+                                         10000        9          60000        1
+                                         25000       10          70000        2
+                                         40000        5         110000        3
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1    10.00    100.00
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                                Reg    Frequency     Percent     Frequency      Percent
+                                --------------------------------------------------------
+                                AK            1       10.00             1        10.00
+                                IM            3       30.00             4        40.00
+                                NE            1       10.00             5        50.00
+                                PW            3       30.00             8        80.00
+                                SE            2       20.00            10       100.00
+
+                                                                 Cumulative    Cumulative
+                               Type     Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               NM              2       20.00             2        20.00
+                               NP              6       60.00             8        80.00
+                               NPRES           2       20.00            10       100.00

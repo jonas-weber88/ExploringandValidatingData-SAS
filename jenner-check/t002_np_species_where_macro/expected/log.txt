@@ -1,0 +1,94 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          /* sample stand-in for the course table pg1.np_species */
+3          libname pg1 ".";
+NOTE: Libref PG1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_a9da831994194a3a8a4e0bd35d3997d5
+4          data pg1.np_species;
+5            length Species_ID $10 Category $10 Scientific_Name $30 Common_Names $30 Abundance $12 Conservation_Status $20;
+6            input Species_ID $ Category $ Scientific_Name & $30. Common_Names & $30. Abundance & $12. Conservation_Status & $20.;
+7            datalines;
+16         ;
+17         run;
+
+NOTE: The data set PG1.NP_SPECIES has 8 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         *****************************************************************************************;
+20         *  1) Write a PROC FREQ step to analyze rows from pg1.np_species.
+21            Include only rows where Species_ID starts with YOSE (Yosemite National Park)
+22            and Category equals Mammal. Generate frequency tables for Abundance and
+23            Conservation_Status.
+24         *  2) Write a PROC PRINT step to list the same subset of rows from pg1.np_species.
+25            Include Species_ID, Category, Scientific_Name, and Common_Names in the report.
+26         *  3) Create a macro variable named ParkCode to store YOSE, and another macro variable
+27            named SpeciesCat to store Mammal. Modify the code to reference the macro variables.
+28         *  4) Change the values of the macro variables to ZION (Zion National Park) and Bird.
+29         ******************************************************************************************;
+30
+31         *1);
+32         proc freq data=pg1.np_species;
+33                   tables Abundance Conservation_Status;
+34                   where Species_ID like "YOSE%" and Category = "Mammal";
+35         run;
+NOTE: There were 3 observations read from the data set PG1.NP_SPECIES.
+      WHERE (Species_ID like 'YOSE%') and (Category='Mammal');
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         *2);
+38         proc print data=pg1.np_species;
+39              var Species_ID Category Scientific_Name Common_Names;
+40              where Species_ID like "YOSE%" and Category = "Mammal";
+41         run;
+
+NOTE: There were 3 observations read from the data set PG1.NP_SPECIES.
+      WHERE (Species_ID like 'YOSE%') and (Category='Mammal');
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         *3) create macro variable;
+44         %let ParkCode=YOSE;
+45         %let SpeciesCat=Mammal;
+46
+47         proc print data=pg1.np_species;
+48              var Species_ID Category Scientific_Name Common_Names;
+49              where Species_ID like "&ParkCode%" and Category = "&SpeciesCat";
+50         run;
+
+NOTE: There were 3 observations read from the data set PG1.NP_SPECIES.
+      WHERE (Species_ID like 'YOSE%') and (Category='Mammal');
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         *4);
+53         %let ParkCode=ZION;
+54         %let SpeciesCat=Bird;
+55
+56         proc print data=pg1.np_species;
+57              var Species_ID Category Scientific_Name Common_Names;
+58              where Species_ID like "&ParkCode%" and Category = "&SpeciesCat";
+59         run;
+
+NOTE: There were 3 observations read from the data set PG1.NP_SPECIES.
+      WHERE (Species_ID like 'ZION%') and (Category='Bird');
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60

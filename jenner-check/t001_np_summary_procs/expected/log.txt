@@ -1,0 +1,111 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          /* sample stand-in for the course table pg1.np_summary */
+3          libname pg1 ".";
+NOTE: Libref PG1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_d03487658b324895835ce347de111f73
+4          data pg1.np_summary;
+5            length Reg $2 Type $20 ParkName $40;
+6            input Reg $ Type $ ParkName & $40. DayVisits TentCampers RVCampers;
+7            datalines;
+18         ;
+19         run;
+
+NOTE: The data set PG1.NP_SUMMARY has 10 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         ***********************************************************;
+22         *  LESSON 2, PRACTICE 1                                   *;
+23         *    a) Complete the PROC PRINT statement to list the     *;
+24         *       first 20 observations in PG1.NP_SUMMARY.          *;
+25         *    b) Add a VAR statement to include only the following *;
+26         *       variables: Reg, Type, ParkName, DayVisits,        *;
+27         *       TentCampers, and RVCampers. Highlight the step    *;
+28         *       and run the selected code.                        *;
+29         *       Do you observe any possible inconsistencies in    *;
+30         *       the data?                                         *;
+31         *    c) Copy the PROC PRINT step and paste it at the end  *;
+32         *       of the program. Change PRINT to MEANS and remove  *;
+33         *       the OBS= data set option. Modify the VAR          *;
+34         *       statement to calculate summary statistics for     *;
+35         *       DayVisits, TentCampers, and RVCampers. Highlight  *;
+36         *       the step and run the selected code.               *;
+37         *    d) Copy the PROC MEANS step and paste it at the end  *;
+38         *       of the program. Change MEANS to UNIVARIATE.       *;
+39         *       Highlight the step and run the selected code.     *;
+40         *    e) Copy the PROC UNIVARIATE step and paste it at the *;
+41         *       end of the program. Change UNIVARIATE to FREQ.    *;
+42         *       Change the VAR statement to a TABLES statement to *;
+43         *       produce frequency tables for Reg and Type.        *;
+44         *       Highlight the step and run the selected code.     *;
+45         *    f) Add comments before each step to document the     *;
+46         *       program. Save the program as np_validate.sas in   *;
+47         *       the output folder.                                *;
+48         ***********************************************************;
+49
+50         *a); /*list first 20 rows*/
+51         proc print data=pg1.np_summary
+52              (obs=20);
+53         run;
+
+NOTE: There were 10 observations read from the data set PG1.NP_SUMMARY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         *b); /*list first 20 rows with selected column*/
+56         proc print data=pg1.np_summary(obs=20);
+57              var Reg Type ParkName DayVisits TentCampers RVCampers;
+58         run;
+
+NOTE: There were 10 observations read from the data set PG1.NP_SUMMARY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+59
+60         *c); /*calculate summary statistics*/
+61         proc means data=pg1.np_summary;
+62              var DayVisits TentCampers RVCampers;
+63         run;
+NOTE: There were 10 observations read from the data set PG1.NP_SUMMARY.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+64
+65         *d); /*examine extreme values*/
+66         proc univariate data=pg1.np_summary;
+67              var DayVisits TentCampers RVCampers;
+68         run;
+NOTE: There were 10 observations read from the data set PG1.NP_SUMMARY.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+69
+70         *e); /*list unique values and frequency counts*/
+71         proc freq data=pg1.np_summary;
+72              tables Reg Type;
+73         run;
+NOTE: There were 10 observations read from the data set PG1.NP_SUMMARY.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74
+75
+76
+77
+78

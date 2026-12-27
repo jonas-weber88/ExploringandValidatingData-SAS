@@ -1,0 +1,43 @@
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                             Abundance    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             Abundant            1       33.33             1        33.33
+                             Common              1       33.33             2        66.67
+                             Uncommon            1       33.33             3       100.00
+
+                                                                        Cumulative    Cumulative
+                        Conservation_Status    Frequency     Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        Not Listed                    1       33.33             1        33.33
+                        Species of Concern            2       66.67             3       100.00
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     2
+
+                            Species_
+                     Obs       ID        Category    Scientific_Name         Common_Names
+
+                      1     YOSE-1001     Mammal     Ursus americanus        Black Bear
+                      2     YOSE-1002     Mammal     Puma concolor           Mountain Lion
+                      3     YOSE-1003     Mammal     Marmota flaviventris    Yellow-bellied Marmot
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     3
+
+                            Species_
+                     Obs       ID        Category    Scientific_Name         Common_Names
+
+                      1     YOSE-1001     Mammal     Ursus americanus        Black Bear
+                      2     YOSE-1002     Mammal     Puma concolor           Mountain Lion
+                      3     YOSE-1003     Mammal     Marmota flaviventris    Yellow-bellied Marmot
+
+                                                   The Jenner System               06:01 Sunday, December 27, 2026     4
+
+                             Species_
+                      Obs       ID        Category    Scientific_Name            Common_Names
+
+                       6     ZION-2001      Bird      Gymnogyps californianus    California Condor
+                       7     ZION-2002      Bird      Falco peregrinus           Peregrine Falcon
+                       8     ZION-2003      Bird      Cyanocitta stelleri        Steller's Jay
+

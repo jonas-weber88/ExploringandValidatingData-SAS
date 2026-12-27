@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_np_species_where_macro",
+  "source_file": "L3-filtering.sas",
+  "source_blob_sha": "b047f37768849b68ea07adc4607118dbb0596d84",
+  "source_commit": "937443652024c0e10171b7a860e3120170b97254",
+  "notes": "script.sas is a byte-identical copy; autoexec.sas supplies a small sample of the course table(s) under libname pg1"
+}

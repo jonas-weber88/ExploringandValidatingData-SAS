@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_np_summary_procs",
+  "source_file": "L3-ExploringData-with-Procedures.sas",
+  "source_blob_sha": "e34818847a098a860b112182cbfea348b776a9c7",
+  "source_commit": "937443652024c0e10171b7a860e3120170b97254",
+  "notes": "script.sas is a byte-identical copy; autoexec.sas supplies a small sample of the course table(s) under libname pg1"
+}
